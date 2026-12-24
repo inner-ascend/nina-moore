@@ -4,23 +4,26 @@ Every address on nina-moore.com and where each button sends people. Updated 24 D
 Keep this file in step with the site: a new page or a changed link updates it in the same commit.
 Prices and checkout links live in `offers.json` (see README → Offers), not here.
 
-## Her pages (nina-moore.com): one continuous page (24 Dec 2026, not live until the merge)
+## Her pages (nina-moore.com): home and Explore (24 Dec 2026, not live until the merge)
 | URL | what it is |
 |---|---|
-| https://nina-moore.com | everything: #stories · #creativity · #inquiry · #nature · #twelve-weeks · #begin · #contact |
-| https://nina-moore.com/about/ | about (footer) |
-| https://nina-moore.com/writing/ | writing, Substack posts (footer) |
+| https://nina-moore.com | home: authorship, creativity, Territories of Being, the nature of the work |
+| https://nina-moore.com/explore/ | three ways to work: #ways · #twelve-weeks · #four-weeks · #membership |
+| https://nina-moore.com/about/ | about |
+| https://nina-moore.com/writing/ | writing (Substack posts) |
 | https://nina-moore.com/links/ | link in bio |
 
 ## Old pages that now redirect (stub pages, set in `redirects.json`)
-/territories-of-being → home · /portal-poem → #creativity · /she-who-becomes → #inquiry · the 12-week pages → #twelve-weeks ·
-circles and membership → #contact · /sittings → #begin · /threshold, /topics/* → #stories (writing-through-change → #creativity).
+/territories-of-being, /portal-poem, /she-who-becomes → /explore/ · mentorship and journey → #twelve-weeks · circles and membership → #membership ·
+/sittings → #four-weeks · /threshold, /topics/* → home #stories (writing-through-change → #creativity).
 
 ## Short links (built from offers.json)
 | URL | goes to |
 |---|---|
-| https://nina-moore.com/go/first-conversation | Calendly, 90 minutes |
-| /go/she-who-becomes, /go/free-monday, /go/sitting, /go/journey, /go/call, /go/portal-poem | legacy: linked nowhere on the site, kept so links already sent still work |
+| https://nina-moore.com/go/first-conversation | Calendly, Territories of Being, 90 minutes, €150 |
+| https://nina-moore.com/go/call | Calendly, Connection Call, 30 minutes |
+| https://nina-moore.com/go/membership | Kajabi checkout, €33/month |
+| /go/she-who-becomes, /go/free-monday, /go/sitting, /go/journey, /go/portal-poem | legacy: linked nowhere on the site, kept so links already sent still work |
 
 ## Where they land
 - https://shewhobecomes.nina-moore.com/offers/JicjMvXT/checkout — She Who Becomes

@@ -9,7 +9,7 @@ const dist = path.join(root, 'dist');
 fs.rmSync(dist, { recursive: true, force: true });
 fs.mkdirSync(dist, { recursive: true });
 
-// site/* -> dist/*   the site (index, about/, writing/, links/,
+// site/* -> dist/*   the site (index, explore/, about/, writing/, links/,
 //                    assets/, img/, sitemap.xml, 404.html). Refresh it with scripts/sync-site.mjs.
 fs.cpSync(path.join(root, 'site'), dist, { recursive: true });
 

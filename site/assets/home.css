@@ -119,9 +119,6 @@ section[aria-labelledby="work"] .frag::before,section[aria-labelledby="work"] .f
 }
 
 /* one continuous page (24 dec 2026) */
-/* the name of the practice, set above the headline */
-.ob__name{margin:0 0 clamp(.8rem,.5rem + .8vw,1.4rem);font:italic 400 clamp(1.5rem,1.2rem + 1.1vw,2.4rem)/1.1 var(--display);letter-spacing:-.005em}
-@media(prefers-reduced-motion:no-preference){.js .ob__name{opacity:0}.ob.is-on .ob__name{animation:ob-fade 2s cubic-bezier(.22,1,.36,1) .2s both}}
 /* a question held beside its answer */
 .ask{margin-top:clamp(4rem,2.5rem + 5vw,8rem);align-items:end}
 .ask__q{font:400 clamp(2rem,1.2rem + 2.9vw,4.25rem)/1.06 var(--display);letter-spacing:-.014em;text-wrap:balance}
@@ -129,8 +126,7 @@ section[aria-labelledby="work"] .frag::before,section[aria-labelledby="work"] .f
 .statement--q{font-size:clamp(2.2rem,1.1rem + 4.6vw,6rem);line-height:1.05;letter-spacing:-.022em}
 .after{margin-top:var(--sp-4)}
 main .grid>.prose{align-content:start}
-/* how we work: heading left, text right */
-.part{margin-top:clamp(4rem,2.5rem + 5vw,8rem);padding-top:var(--sp-3);border-top:1px solid var(--rule)}
-.begin__cta{margin-top:var(--sp-3)}
+.left-out{display:grid;gap:var(--sp-3);justify-items:start;margin-top:var(--sp-5)}
+.to-explore{margin-top:clamp(-3rem,-2vw,-1rem)}
 /* hidden words keep their final width, so an #anchor lands where it should while the sentences ink in */
 @media(prefers-reduced-motion:no-preference){[data-ink].ink-ready .w{letter-spacing:normal}}
