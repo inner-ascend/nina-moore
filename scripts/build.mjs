@@ -9,7 +9,7 @@ const dist = path.join(root, 'dist');
 fs.rmSync(dist, { recursive: true, force: true });
 fs.mkdirSync(dist, { recursive: true });
 
-// site/* -> dist/*   the new site (index, about/, portal-poem/, she-who-becomes/, writing/,
+// site/* -> dist/*   the site (index, explore/, about/, writing/, links/,
 //                    assets/, img/, sitemap.xml, 404.html). Refresh it with scripts/sync-site.mjs.
 fs.cpSync(path.join(root, 'site'), dist, { recursive: true });
 
@@ -28,7 +28,9 @@ const redirects = JSON.parse(fs.readFileSync(path.join(root, 'redirects.json'), 
 delete redirects._readme;
 const escA = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const bad = [];
-for (const [from, to] of Object.entries(redirects)) {
+for (const [from, dest] of Object.entries(redirects)) {
+  const [to, anchor] = dest.split('#');            // canonical is the page; the visitor lands on the section
+  const hash = anchor ? '#' + anchor : '';
   const file = path.join(dist, from, 'index.html');
   const target = path.join(dist, to, 'index.html');
   if (fs.existsSync(file)) bad.push(`${from} is a real page, not a redirect source`);
@@ -46,10 +48,10 @@ for (const [from, to] of Object.entries(redirects)) {
 ${tTitle}
 ${tShare}
 <link rel="canonical" href="https://nina-moore.com${escA(to)}">
-<meta http-equiv="refresh" content="0; url=${escA(to)}">
-<script>location.replace(${JSON.stringify(to)} + location.search + location.hash);</script>
+<meta http-equiv="refresh" content="0; url=${escA(dest)}">
+<script>location.replace(${JSON.stringify(to)} + location.search + ${hash ? JSON.stringify(hash) : 'location.hash'});</script>
 <style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#f4efe6;color:#1e1b16;font:18px/1.5 Georgia,serif}a{color:inherit}</style>
-</head><body><p>This page has moved to <a href="${escA(to)}">nina-moore.com${escA(to)}</a>.</p></body></html>
+</head><body><p>This page has moved to <a href="${escA(dest)}">nina-moore.com${escA(to)}</a>.</p></body></html>
 `);
 }
 if (bad.length) { console.error('redirects.json:\n  ' + bad.join('\n  ')); process.exit(1); }

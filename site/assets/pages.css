@@ -54,3 +54,12 @@
 .lost{padding-top:clamp(3rem,1.5rem + 8vw,9rem)}
 .lost .statement{margin-block:var(--sp-3) var(--sp-5)}
 .lost__mark{width:clamp(4rem,3rem + 4vw,7rem);height:auto;color:var(--muted)}
+
+/* one offer (24 dec 2026): the About ending is a single large link */
+.about-explore a{text-decoration:none}
+.about-explore a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+.about-explore .arr{display:inline-block;transition:transform .35s var(--ease)}
+.about-explore a:hover .arr{transform:translateX(.2em)}
+
+.about-art__fig{align-self:start}
+main .grid>.prose{align-content:start}

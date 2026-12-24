@@ -1,0 +1,28 @@
+/* nina moore · Explore: three ways to work with me. loads after site.css. */
+.ways-head{display:grid;gap:var(--sp-4);padding-top:clamp(2rem,1rem + 4vw,4.5rem)}
+.ways-head__title{font:400 clamp(3.2rem,1.4rem + 6.8vw,8.5rem)/.93 var(--display);letter-spacing:-.022em;text-wrap:balance;max-width:9ch}
+.ways-head__sub{margin-top:clamp(1rem,.6rem + 1.4vw,2rem);font:italic 400 var(--fs-h3)/1.2 var(--display);color:var(--ink-2)}
+.ways-head__fig img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 56%}
+@media(min-width:900px){.ways-head{grid-template-columns:7fr 5fr;align-items:end;column-gap:clamp(1rem,2.4vw,2.5rem)}}
+
+/* the three choices. twelve weeks holds the centre and the most room; on a phone they stack */
+.three{display:grid;margin-top:clamp(2.5rem,1.5rem + 3vw,4.5rem);border-top:1px solid var(--fg)}
+.three__way{display:flex;flex-direction:column;gap:var(--sp-3);padding-block:var(--sp-4) var(--sp-5)}
+.three__way+.three__way{border-top:1px solid var(--rule)}
+.three__foot{display:grid;gap:var(--sp-2);justify-items:start;padding-top:var(--sp-2)}
+@media(min-width:960px){
+  .three{grid-template-columns:1fr 1.6fr 1fr}
+  .three__way{padding:var(--sp-4) clamp(1.25rem,2.2vw,2.5rem) var(--sp-2)}
+  .three__way:first-child{padding-left:0}.three__way:last-child{padding-right:0}
+  .three__way+.three__way{border-top:0;border-left:1px solid var(--rule)}
+}
+.terms{font-size:1.0625rem;line-height:1.5}
+.terms strong{display:block;font-weight:500}
+
+/* the three sections */
+section[id],#ways{scroll-margin-top:0}
+.big{margin-bottom:clamp(2.5rem,1.5rem + 4vw,5rem);font:400 clamp(2.1rem,1.1rem + 3.7vw,5rem)/1.05 var(--display);letter-spacing:-.018em;text-wrap:balance;max-width:22ch}
+.grid>.prose{align-content:start}
+.part{margin-top:clamp(4rem,2.5rem + 5vw,8rem);padding-top:var(--sp-3);border-top:1px solid var(--rule)}
+.book{display:grid;gap:1.1em;margin-top:var(--sp-3);padding-top:var(--sp-3);border-top:1px solid var(--fg)}
+.book__cta{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;margin-top:.4rem}

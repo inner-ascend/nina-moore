@@ -1,35 +1,29 @@
 # Site map: every URL
 
-Every address on nina-moore.com and where each button sends people. Updated 11 Nov 2026.
+Every address on nina-moore.com and where each button sends people. Updated 24 Dec 2026.
 Keep this file in step with the site: a new page or a changed link updates it in the same commit.
 Prices and checkout links live in `offers.json` (see README → Offers), not here.
 
-## Her pages (nina-moore.com) — the rebrand (not live until the merge)
+## Her pages (nina-moore.com): home and Explore (24 Dec 2026, not live until the merge)
 | URL | what it is |
 |---|---|
-| https://nina-moore.com | home: two doors, Portal Poem and She Who Becomes |
-| https://nina-moore.com/portal-poem/ | Portal Poem hub |
-| https://nina-moore.com/portal-poem/mentorship/ | 12-week private mentorship (apply) |
-| https://nina-moore.com/portal-poem/circles/ | writing circles (join) |
-| https://nina-moore.com/she-who-becomes/ | She Who Becomes hub (the Instagram bio link) |
-| https://nina-moore.com/she-who-becomes/journey/ | 12-week journey |
-| https://nina-moore.com/she-who-becomes/membership/ | €33/month membership |
+| https://nina-moore.com | home: authorship, creativity, Territories of Being, the nature of the work |
+| https://nina-moore.com/explore/ | three ways to work: #ways · #twelve-weeks · #four-weeks · #membership |
 | https://nina-moore.com/about/ | about |
 | https://nina-moore.com/writing/ | writing (Substack posts) |
+| https://nina-moore.com/links/ | link in bio |
 
 ## Old pages that now redirect (stub pages, set in `redirects.json`)
-/preview, /links → home · /sittings, /threshold, /topics/* → She Who Becomes (writing-through-change → Portal Poem).
-The site files live in `site/` (sync with `node scripts/sync-site.mjs`); `public/` holds favicon, robots.txt and share cards.
+/territories-of-being, /portal-poem, /she-who-becomes → /explore/ · mentorship and journey → #twelve-weeks · circles and membership → #membership ·
+/sittings → #four-weeks · /threshold, /topics/* → home #stories (writing-through-change → #creativity).
 
-## Short links (built from offers.json — Instagram, Stories, DMs, emails)
+## Short links (built from offers.json)
 | URL | goes to |
 |---|---|
-| https://nina-moore.com/go/she-who-becomes | Kajabi checkout, She Who Becomes, €33/month |
-| https://nina-moore.com/go/free-monday | Kajabi checkout, She Who Becomes with a 7-day free trial (made 12 Nov for the Monday gathering), then €33/month |
-| https://nina-moore.com/go/sitting | Kajabi checkout, a sitting, €85 |
-| https://nina-moore.com/go/journey | Kajabi checkout, The Journey, €420 |
-| https://nina-moore.com/go/call | Calendly, free discovery call |
-| https://nina-moore.com/go/portal-poem | Kajabi Portal Poem page (apply by email) |
+| https://nina-moore.com/go/first-conversation | Calendly, Territories of Being, 90 minutes, €150 |
+| https://nina-moore.com/go/call | Calendly, Connection Call, 30 minutes |
+| https://nina-moore.com/go/membership | Kajabi checkout, €33/month |
+| /go/she-who-becomes, /go/free-monday, /go/sitting, /go/journey, /go/portal-poem | legacy: linked nowhere on the site, kept so links already sent still work |
 
 ## Where they land
 - https://shewhobecomes.nina-moore.com/offers/JicjMvXT/checkout — She Who Becomes
