@@ -117,3 +117,10 @@ section[aria-labelledby="work"] .frag::before,section[aria-labelledby="work"] .f
   .js main .dev img{filter:sepia(.55) brightness(1.35) contrast(.8) saturate(.5);transition:filter 2.8s cubic-bezier(.4,0,.2,1) .2s;will-change:transform}
   .js main .dev.in img{filter:none}
 }
+
+/* 03 · Territories of Being: two invitations of equal weight, one shared closing passage (24 dec 2026) */
+.tob-intro{margin-bottom:clamp(3rem,2rem + 4vw,6rem)}
+.practice__q{font:400 var(--fs-h2)/1.04 var(--display);letter-spacing:-.006em;text-wrap:balance;max-width:15ch}
+@media(min-width:900px){.spread .practice__q{min-height:3.12em}}
+.statement--q{font-size:clamp(2.1rem,1.1rem + 3.9vw,5.2rem);line-height:1.06;letter-spacing:-.02em}
+.tob-links{margin-top:var(--sp-3)}

@@ -1,52 +1,91 @@
 {
-  "_readme": "One list of every offer. In any page, link to /go/<id> — the build swaps it for the real URL below, and also publishes nina-moore.com/go/<id> as a short link for Instagram, DMs and emails. Change a checkout here once and every button on the site follows.",
+  "_readme": "One list of every offer. In any page, link to /go/<id> — the build swaps it for the real URL below, and also publishes nina-moore.com/go/<id> as a short link for Instagram, DMs and emails. Change a checkout here once and every button on the site follows. The first three are the public offers on /territories-of-being/. The ones marked \"legacy\" are linked nowhere on the site: they stay only so short links already sent in DMs and emails keep working.",
+  "first-conversation": {
+    "name": "Territories of Being — the first conversation",
+    "price": "€150",
+    "url": "https://calendly.com/ninamoorerising/territories-of-being",
+    "page": "/territories-of-being/#twelve-weeks",
+    "share": {
+      "title": "Territories of Being — the first conversation",
+      "description": "90 minutes · €150",
+      "image": "/assets/og/territories-of-being.jpg"
+    }
+  },
+  "four-conversations": {
+    "name": "Territories of Being — four conversations",
+    "price": "€450",
+    "url": "mailto:hello@nina-moore.com?subject=Four%20conversations",
+    "page": "/territories-of-being/#sessions",
+    "share": {
+      "title": "Territories of Being — four conversations",
+      "description": "75 minutes each, over eight weeks · €450",
+      "image": "/assets/og/territories-of-being.jpg"
+    }
+  },
+  "gatherings": {
+    "name": "Territories of Being — the weekly gatherings",
+    "price": "€33 / month",
+    "url": "https://shewhobecomes.nina-moore.com/offers/JicjMvXT/checkout",
+    "page": "/territories-of-being/#gatherings",
+    "share": {
+      "title": "Territories of Being — the weekly gatherings",
+      "description": "Once a week, we gather around a question. €33 a month.",
+      "image": "/assets/og/territories-of-being.jpg"
+    }
+  },
   "she-who-becomes": {
     "name": "She Who Becomes",
     "price": "€33 / month",
     "url": "https://shewhobecomes.nina-moore.com/offers/JicjMvXT/checkout",
-    "page": "/she-who-becomes/membership/",
+    "page": null,
     "share": {
       "title": "She Who Becomes — a community for women at a threshold",
       "description": "You're not lost. You're in between. A community for women devoted to the lifelong art of becoming. €33 / month.",
       "image": "/assets/og/she-who-becomes.jpg"
-    }
+    },
+    "legacy": true
   },
   "free-monday": {
     "name": "She Who Becomes — 14 days free",
     "price": "14 days free, then €33 / month",
     "url": "https://shewhobecomes.nina-moore.com/offers/BfVJFP2a/checkout",
-    "page": "/she-who-becomes/membership/",
+    "page": null,
     "share": {
       "title": "She Who Becomes — 14 days free",
       "description": "You're not lost. You're in between. A community for women devoted to the lifelong art of becoming. 14 days free, then €33 / month.",
       "image": "/go-cards/free-monday.jpg"
-    }
+    },
+    "legacy": true
   },
   "sitting": {
     "name": "A sitting — 90 minutes, one to one",
     "price": "€85",
     "url": "https://shewhobecomes.nina-moore.com/offers/kcUZF3p6/checkout",
-    "page": null
+    "page": null,
+    "legacy": true
   },
   "journey": {
     "name": "The Journey — four 60-minute sessions",
     "price": "€420",
     "url": "https://shewhobecomes.nina-moore.com/offers/TX52BXP2/checkout",
-    "page": null
+    "page": null,
+    "legacy": true
   },
   "call": {
     "name": "Free 20-minute discovery call",
     "price": "free",
     "url": "https://calendly.com/ninamoorerising/free-discovery",
-    "page": null
+    "page": null,
+    "legacy": true
   },
   "portal-poem": {
     "name": "Portal Poem — 12-week private mentorship",
     "price": "by application",
     "url": "https://shewhobecomes.nina-moore.com/portal-poem",
-    "page": "/portal-poem/mentorship/",
+    "page": null,
     "share": {
       "image": "/assets/og/portal-poem.jpg"
-    }
+    },
+    "legacy": true
   }
 }
