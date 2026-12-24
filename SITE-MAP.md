@@ -4,26 +4,22 @@ Every address on nina-moore.com and where each button sends people. Updated 24 D
 Keep this file in step with the site: a new page or a changed link updates it in the same commit.
 Prices and checkout links live in `offers.json` (see README → Offers), not here.
 
-## Her pages (nina-moore.com): one practice, one offer (24 Dec 2026, not live until the merge)
+## Her pages (nina-moore.com): one continuous page (24 Dec 2026, not live until the merge)
 | URL | what it is |
 |---|---|
-| https://nina-moore.com | home, five numbered sections |
-| https://nina-moore.com/territories-of-being/ | the whole offer: #threshold · #work · #twelve-weeks · #sessions · #gatherings |
-| https://nina-moore.com/about/ | about |
-| https://nina-moore.com/writing/ | writing (Substack posts) |
+| https://nina-moore.com | everything: #stories · #creativity · #inquiry · #nature · #twelve-weeks · #begin · #contact |
+| https://nina-moore.com/about/ | about (footer) |
+| https://nina-moore.com/writing/ | writing, Substack posts (footer) |
 | https://nina-moore.com/links/ | link in bio |
 
 ## Old pages that now redirect (stub pages, set in `redirects.json`)
-/portal-poem, /portal-poem/mentorship → #work · /she-who-becomes → #threshold · /she-who-becomes/journey → #twelve-weeks ·
-/portal-poem/circles, /she-who-becomes/membership → #gatherings · /sittings → #sessions · /threshold, /topics/* → #threshold (writing-through-change → #work).
-The site files live in `site/`; `public/` holds favicon, robots.txt and share cards.
+/territories-of-being → home · /portal-poem → #creativity · /she-who-becomes → #inquiry · the 12-week pages → #twelve-weeks ·
+circles and membership → #contact · /sittings → #begin · /threshold, /topics/* → #stories (writing-through-change → #creativity).
 
 ## Short links (built from offers.json)
 | URL | goes to |
 |---|---|
-| https://nina-moore.com/go/first-conversation | Calendly, 90 minutes, €150 |
-| https://nina-moore.com/go/four-conversations | email to Nina, €450 |
-| https://nina-moore.com/go/gatherings | Kajabi checkout, weekly gatherings, €33/month |
+| https://nina-moore.com/go/first-conversation | Calendly, 90 minutes |
 | /go/she-who-becomes, /go/free-monday, /go/sitting, /go/journey, /go/call, /go/portal-poem | legacy: linked nowhere on the site, kept so links already sent still work |
 
 ## Where they land

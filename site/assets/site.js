@@ -6,8 +6,8 @@ function top(){if(moved)return;scrollTo(0,0);try{document.documentElement.scroll
 top();[50,250,700].forEach(function(t){setTimeout(top,t)});addEventListener('load',top);addEventListener('pageshow',top);})();
 /* nina moore · progressive enhancement only. the site reads fully without this file.
    .rise   fades in once on view
-   .leaf   Portal Poem page turn: swings in from its spine once on view
-   [data-draw] on an <svg>: its paths draw themselves with scroll (the She Who Becomes coil)
+   .leaf   page turn: swings in from its spine once on view
+   [data-draw] on an <svg>: its paths draw themselves with scroll
    prefers-reduced-motion: nothing moves, every path is fully drawn. */
 (function(){
   var mq=window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -77,4 +77,15 @@ top();[50,250,700].forEach(function(t){setTimeout(top,t)});addEventListener('loa
   }
   window.addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(f)}},{passive:true});
   h.addEventListener('focusin',function(){h.classList.remove('is-hidden')});
+})();
+
+/* arriving on an #anchor from an old address: fonts settle after the browser has jumped, so line the section up again
+   (only until the reader touches the page) */
+(function(){
+  if(!location.hash)return;
+  var moved=false,go=function(){
+    if(moved)return;var e=document.getElementById(location.hash.slice(1));if(e)e.scrollIntoView({behavior:'instant',block:'start'});
+  };
+  ['wheel','touchstart','keydown','pointerdown'].forEach(function(n){addEventListener(n,function(){moved=true},{once:true,passive:true})});
+  addEventListener('load',function(){go();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){requestAnimationFrame(go)});setTimeout(go,900)});
 })();
