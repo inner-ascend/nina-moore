@@ -59,6 +59,7 @@
   var t=ob.querySelector('.ob__title'),i=0,out=[];
   t.setAttribute('aria-label',t.textContent);
   t.childNodes.forEach(function(n){
+    if(n.nodeName==='BR'){out.push('<br>');return}
     var it=n.nodeType===1;
     (n.textContent||'').split(/\s+/).forEach(function(w){if(w)out.push('<span class="w" aria-hidden="true" style="--i:'+(i++)+'">'+(it?'<em>'+w+'</em>':w)+'</span>')});
   });

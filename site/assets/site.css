@@ -141,24 +141,24 @@ a:hover{text-decoration-thickness:2px}
 /* slim on the way down, back on the way up (site.js) */
 .site-header.is-hidden{transform:translateY(-101%)}
 @media(prefers-reduced-motion:reduce){.site-header{transition:none}}
-/* her name set as a wordmark in the centre; Explore on the left, About and Writing on the right */
-.site-header__in{display:grid;justify-items:center;gap:.35rem;padding-block:1.1rem .35rem}
+/* her name set as a wordmark in the centre; Work with me on the left, About and Writing on the right */
+.site-header__in{display:grid;justify-items:center;gap:0;padding-block:.35rem 0}
 .masthead{font:400 clamp(2rem,1.5rem + 1.6vw,2.9rem)/1 var(--display);letter-spacing:-.012em;text-decoration:none;padding:.35rem 0;white-space:nowrap}
 .site-header__in nav{width:100%}
 .nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 clamp(1rem,2.6vw,2.5rem)}
 .nav a{display:inline-block;padding:.75rem 0;font:400 .9375rem/1 var(--sans);letter-spacing:.02em;text-decoration:none;border-bottom:1px solid transparent}
-.nav a:hover{border-bottom-color:currentColor}
-.nav a[aria-current="page"]{border-bottom-color:currentColor}
+.nav a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.5em}
+.nav a[aria-current="page"]{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.5em}
 @media(min-width:960px){
-  .site-header__in{position:relative;display:block;padding-block:1.6rem}
+  .site-header__in{position:relative;display:block;padding-block:.95rem}
   .nav{justify-content:flex-start;flex-wrap:nowrap}
   .nav li:first-child{margin-right:auto}
-  .nav a{font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase}
+  .nav a{padding:.95rem 0;font-size:.8125rem;letter-spacing:.14em;text-transform:uppercase}
   .masthead{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
 }
 @media(max-width:560px){
   .nav{gap:0 .9rem}
-  .nav a{font-size:.8125rem;padding:.7rem 0}
+  .nav a{font-size:.875rem;padding:.95rem 0}
 }
 
 /* ---------- hero (home): cover + two doors ---------- */
