@@ -127,6 +127,9 @@ section[aria-labelledby="work"] .frag::before,section[aria-labelledby="work"] .f
 .ask+.statement{margin-top:clamp(5rem,3rem + 8vw,10rem)}
 .statement--q{font-size:clamp(2.2rem,1.1rem + 4.6vw,6rem);line-height:1.05;letter-spacing:-.022em}
 .after{margin-top:var(--sp-4)}
+/* the sentence between the hero and section 01: same air above and below */
+.between{padding-top:var(--sp-section)}
+.between .statement{margin-block:0;text-align:center;font-style:italic}
 main .grid>.prose{align-content:start}
 .to-explore{margin-top:clamp(-3rem,-2vw,-1rem)}
 /* hidden words keep their final width, so an #anchor lands where it should while the sentences ink in */
