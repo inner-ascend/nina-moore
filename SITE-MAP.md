@@ -4,7 +4,7 @@ Every address on nina-moore.com and where each button sends people. Updated 24 D
 Keep this file in step with the site: a new page or a changed link updates it in the same commit.
 Prices and checkout links live in `offers.json` (see README → Offers), not here.
 
-## Her pages (nina-moore.com): home and Explore (24 Dec 2026, not live until the merge)
+## Her pages (nina-moore.com): home and Explore (24 Dec 2026; hero and menu revised in revision-07)
 | URL | what it is |
 |---|---|
 | https://nina-moore.com | home: authorship, creativity, Territories of Being, the nature of the work |
