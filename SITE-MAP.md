@@ -13,6 +13,8 @@ Prices and checkout links live in `offers.json` (see README → Offers), not her
 | https://nina-moore.com/writing/ | writing (Substack posts) |
 | https://nina-moore.com/links/ | link in bio |
 
+**Founding price, twelve weeks (26 Dec 2026):** €650 instead of €2,400 for the first four people. Written in two places in `site/explore/index.html`; a comment beside each says what to put back when the four places are taken.
+
 ## Old pages that now redirect (stub pages, set in `redirects.json`)
 /territories-of-being, /portal-poem, /she-who-becomes → /explore/ · mentorship and journey → #twelve-weeks · circles and membership → #membership ·
 /sittings → #four-weeks · /threshold, /topics/* → home #stories (writing-through-change → #creativity).
