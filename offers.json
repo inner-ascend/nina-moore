@@ -1,5 +1,5 @@
 {
-  "_readme": "One list of every offer. In any page, link to /go/<id> — the build swaps it for the real URL below, and also publishes nina-moore.com/go/<id> as a short link for Instagram, DMs and emails. Change a checkout here once and every button on the site follows. The buttons on /explore/ use first-conversation, call and membership: to change where one goes, change its \"url\" here. \"connected\": false takes the button off the page and sends the short link to the offer's section instead; delete that line (and check the \"url\") to connect it. The ones marked \"legacy\" are linked nowhere on the site: they stay only so short links already sent in DMs and emails keep working.",
+  "_readme": "One list of every offer. In any page, link to /go/<id> — the build swaps it for the real URL below, and also publishes nina-moore.com/go/<id> as a short link for Instagram, DMs and emails. Change a checkout here once and every button on the site follows. The buttons on /explore/ use first-conversation, four-weeks and membership: to change where one goes, change its \"url\" here. \"connected\": false takes the button off the page and sends the short link to the offer's section instead; delete that line (and check the \"url\") to connect it. The ones marked \"legacy\" are linked nowhere on the site: they stay only so short links already sent in DMs and emails keep working.",
   "first-conversation": {
     "name": "Territories of Being — the first conversation",
     "price": "€150",
@@ -8,6 +8,17 @@
     "share": {
       "title": "Territories of Being — a first conversation",
       "description": "A ninety-minute conversation with Nina Moore, online in English, French or Spanish.",
+      "image": "/assets/og/home.jpg"
+    }
+  },
+  "four-weeks": {
+    "name": "Territories of Being — four weeks, 4 × 75 minutes (paid directly on Stripe)",
+    "price": "€450",
+    "url": "https://buy.stripe.com/7sYeVd2X80jBgPGbgk43S0d",
+    "page": "/explore/#four-weeks",
+    "share": {
+      "title": "Territories of Being — four weeks of conversation",
+      "description": "Four private 75-minute conversations with Nina Moore, online in English, French or Spanish.",
       "image": "/assets/og/home.jpg"
     }
   },
@@ -25,7 +36,7 @@
     "page": "/explore/#membership",
     "share": {
       "title": "Territories of Being — membership",
-      "description": "A continuing conversation. Weekly gatherings in a group, €33 a month.",
+      "description": "A continuing conversation. Weekly gatherings in a group, €33 a month. Opens in February.",
       "image": "/assets/og/home.jpg"
     }
   },
