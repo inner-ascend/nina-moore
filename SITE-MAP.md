@@ -22,7 +22,7 @@ Prices and checkout links live in `offers.json` (see README → Offers), not her
 |---|---|
 | https://nina-moore.com/go/first-conversation | Calendly, Territories of Being, 90 minutes, €150 |
 | https://nina-moore.com/go/call | Calendly, Connection Call, 30 minutes |
-| https://nina-moore.com/go/membership | Kajabi checkout, €33/month |
+| https://nina-moore.com/go/membership | NOT CONNECTED YET (26 Dec 2026): goes to /explore/#membership, and the button is off the page. To connect: `offers.json` → membership → delete `"connected": false`. Was the Kajabi checkout, €33/month |
 | /go/she-who-becomes, /go/free-monday, /go/sitting, /go/journey, /go/portal-poem | legacy: linked nowhere on the site, kept so links already sent still work |
 
 ## Where they land

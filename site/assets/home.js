@@ -51,8 +51,8 @@
   setTimeout(once,1200);
 })();
 
-/* hero "open road": split the heading into words for the ink entrance, then start once the photo and fonts are in
-   (a failsafe starts it after 2.5s regardless). reduced motion: nothing hidden, nothing moves. */
+/* hero "open road": split the heading into words for the ink entrance, then start straight away; the photo
+   follows the moment it has loaded. reduced motion: nothing hidden, nothing moves. */
 (function(){
   var ob=document.querySelector('.ob');
   if(!ob||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
@@ -66,8 +66,11 @@
   t.innerHTML=out.join(' ');
   var img=ob.querySelector('img'),done=false;
   function go(){if(done)return;done=true;requestAnimationFrame(function(){ob.classList.add('is-on')})}
-  Promise.all([img.complete?0:new Promise(function(r){img.onload=img.onerror=r}),document.fonts?document.fonts.ready:0]).then(go);
-  setTimeout(go,2500);
+  // the words never wait for the photo: they start once the fonts are in, or after .4s regardless
+  if(document.fonts)document.fonts.ready.then(go);
+  setTimeout(go,400);
+  function ph(){if(img.naturalWidth)ob.classList.add('has-ph')}
+  if(img.complete)ph();else img.addEventListener('load',ph);
 })();
 
 /* homepage motion (see home.css): ink statements, drifting photos, the hero easing away.

@@ -68,7 +68,8 @@ def parse(xml_bytes):
         except (TypeError, ValueError):
             date = None
         # Substack puts the post subtitle in <description>; fall back to the body text
-        excerpt = (it.findtext("description") or "").strip()
+        # (the feed escapes it twice: "It&amp;#8217;s" must read "It’s")
+        excerpt = html.unescape(it.findtext("description") or "").strip()
         if not excerpt:
             body = re.sub(r"<[^>]+>", " ", it.findtext(CONTENT_NS) or "")
             excerpt = clip(html.unescape(body), EXCERPT_CHARS)
@@ -114,13 +115,14 @@ def self_check():
     """Tiny offline check: parsing keeps Substack links, drops others, escapes text."""
     sample = b"""<rss><channel>
       <item><title>A &amp; B &lt;i&gt;</title><link>https://ninamoore.substack.com/p/x</link>
-        <pubDate>Mon, 16 Nov 2026 23:17:20 GMT</pubDate><description>Sub</description></item>
+        <pubDate>Mon, 16 Nov 2026 23:17:20 GMT</pubDate><description>It&amp;#8217;s &amp;lt;b&amp;gt;</description></item>
       <item><title>Elsewhere</title><link>https://evil.example/p</link></item>
     </channel></rss>"""
     got = parse(sample)
     assert [x["title"] for x in got] == ["A & B <i>"], got
     out = render(got)
     assert "A &amp; B &lt;i&gt;" in out and "evil" not in out and "16 Nov 2026" in out, out
+    assert "It’s &lt;b&gt;" in out and "8217" not in out, out  # double-escaped feed text reads right, still escaped
     assert render([]) == FALLBACK
 
 

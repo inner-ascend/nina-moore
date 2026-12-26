@@ -75,10 +75,19 @@ const htmlFiles = (dir, acc = []) => {
   return acc;
 };
 
+// "connected": false in offers.json: the offer has no checkout yet. Its button is left out of
+// the page and its short link goes to the section that describes it.
+for (const [id, o] of Object.entries(offers)) {
+  if (o.connected !== false) continue;
+  if (!o.page) { console.error(`${id} is not connected and has no "page" to send people to`); process.exit(1); }
+  o.url = o.page;
+}
+
 const unknown = new Set();
 for (const file of htmlFiles(dist)) {
   const html = fs.readFileSync(file, 'utf8');
-  const out = html.replace(/(["'])\/go\/([a-z0-9-]+)\/?\1/g, (m, q, id) => {
+  const out = html.replace(/[ \t]*<p class="book__cta"><a [^>]*href="\/go\/([a-z0-9-]+)"[^>]*>[^]*?<\/p>\n?/g,
+    (m, id) => (offers[id]?.connected === false ? '' : m)).replace(/(["'])\/go\/([a-z0-9-]+)\/?\1/g, (m, q, id) => {
     if (!offers[id]) { unknown.add(`${id} (in ${path.relative(dist, file)})`); return m; }
     return q + offers[id].url + q;
   });
