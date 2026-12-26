@@ -13,7 +13,7 @@ Prices and checkout links live in `offers.json` (see README → Offers), not her
 | https://nina-moore.com/writing/ | writing (Substack posts) |
 | https://nina-moore.com/links/ | link in bio |
 
-**Founding price, twelve weeks (26 Dec 2026):** 3 × €650 (€1,950) instead of 3 × €800 (€2,400) for the first four people. Written in two places in `site/explore/index.html`; a comment beside each says what to put back when the four places are taken.
+**Founding price, twelve weeks (26 Dec 2026):** 3 × €620 (€1,860) instead of 3 × €800 (€2,400) for the first four people. Written in two places in `site/explore/index.html`; a comment beside each says what to put back when the four places are taken.
 
 ## Old pages that now redirect (stub pages, set in `redirects.json`)
 /territories-of-being, /portal-poem, /she-who-becomes → /explore/ · mentorship and journey → #twelve-weeks · circles and membership → #membership ·
@@ -24,7 +24,7 @@ Prices and checkout links live in `offers.json` (see README → Offers), not her
 |---|---|
 | https://nina-moore.com/go/first-conversation | Calendly, Territories of Being, 90 minutes, €150 |
 | https://nina-moore.com/go/four-weeks | Stripe, 4 × 75 minutes, €450 (the four weeks button) |
-| https://nina-moore.com/go/call | Calendly, Connection Call, 30 minutes |
+| https://nina-moore.com/go/call | Calendly, Connection Call, 30 minutes (the discovery call button at the end of the home page) |
 | https://nina-moore.com/go/membership | NOT CONNECTED YET (26 Dec 2026): goes to /explore/#membership, and the button is off the page. To connect: `offers.json` → membership → delete `"connected": false`, put the new link in `url`, and remove the two "Opens in February" lines in `site/explore/index.html` (and in its share text). Was the Kajabi checkout, €33/month |
 | /go/she-who-becomes, /go/free-monday, /go/sitting, /go/journey, /go/portal-poem | legacy: linked nowhere on the site, kept so links already sent still work |
 

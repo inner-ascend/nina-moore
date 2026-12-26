@@ -135,3 +135,5 @@ main .grid>.prose{align-content:start}
 .to-explore{margin-top:clamp(-3rem,-2vw,-1rem)}
 /* hidden words keep their final width, so an #anchor lands where it should while the sentences ink in */
 @media(prefers-reduced-motion:no-preference){[data-ink].ink-ready .w{letter-spacing:normal}}
+/* discovery call, at the end of the home page */
+.call__cta{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.25rem;padding-top:var(--sp-2)}
