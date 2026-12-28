@@ -2,6 +2,7 @@
 .ways-head{display:grid;gap:var(--sp-4);padding-top:clamp(2rem,1rem + 4vw,4.5rem)}
 .ways-head__title{font:400 clamp(3.2rem,1.4rem + 6.8vw,8.5rem)/.93 var(--display);letter-spacing:-.022em;text-wrap:balance;max-width:9ch}
 .ways-head__sub{margin-top:clamp(1rem,.6rem + 1.4vw,2rem);font:italic 400 var(--fs-h3)/1.2 var(--display);color:var(--ink-2)}
+.ways-head__call{display:flex;flex-wrap:wrap;align-items:center;gap:.1rem 1.1rem;margin-top:clamp(1rem,.6rem + 1.2vw,1.75rem)}
 .ways-head__fig img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 56%}
 @media(min-width:900px){.ways-head{grid-template-columns:7fr 5fr;align-items:end;column-gap:clamp(1rem,2.4vw,2.5rem)}}
 
