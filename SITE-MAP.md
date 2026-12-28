@@ -25,22 +25,21 @@ Prices and checkout links live in `offers.json` (see README → Offers), not her
 | https://nina-moore.com/go/first-conversation | Calendly, Territories of Being, 90 minutes, €150 |
 | https://nina-moore.com/go/four-weeks | Calendly package, 4 × 75 minutes, €450: pay, then book each session (the four weeks button) |
 | https://nina-moore.com/go/call | Calendly, Connection Call, 30 minutes (the discovery call button at the end of the home page) |
-| https://nina-moore.com/go/membership | NOT CONNECTED YET (26 Dec 2026): goes to /explore/#membership, and the button is off the page. To connect: `offers.json` → membership → delete `"connected": false`, put the new link in `url`, and remove the two "Opens in February" lines in `site/explore/index.html` (and in its share text). Was the Kajabi checkout, €33/month |
-| /go/she-who-becomes, /go/free-monday, /go/sitting, /go/journey, /go/portal-poem | legacy: linked nowhere on the site, kept so links already sent still work |
+| https://nina-moore.com/go/membership | NOT CONNECTED YET (26 Dec 2026): goes to /explore/#membership, and the button is off the page. To connect: `offers.json` → membership → delete `"connected": false`, put the new link in `url`, and remove the two "Opens in February" lines in `site/explore/index.html` (and in its share text). Not Kajabi |
+| /go/she-who-becomes, /go/free-monday | legacy, opens /explore/#membership |
+| /go/sitting, /go/portal-poem | legacy, opens /explore/#twelve-weeks |
+| /go/journey | legacy, opens the four weeks Calendly package |
 
 ## Where they land
-- https://shewhobecomes.nina-moore.com/offers/JicjMvXT/checkout — She Who Becomes
-- https://shewhobecomes.nina-moore.com/offers/BfVJFP2a/checkout — She Who Becomes, 7 days free
-- https://shewhobecomes.nina-moore.com/offers/kcUZF3p6/checkout — a sitting
-- https://shewhobecomes.nina-moore.com/offers/TX52BXP2/checkout — The Journey
 - https://calendly.com/ninamoorerising/free-discovery — free call
-- https://shewhobecomes.nina-moore.com/portal-poem — Portal Poem
 
 ## Kajabi (shewhobecomes.nina-moore.com)
+The site does not link to Kajabi anywhere (27 Dec 2026). These pages still exist there:
+
 | URL | state |
 |---|---|
 | https://shewhobecomes.nina-moore.com/login | members log in here (the bare subdomain shows this too) |
-| https://shewhobecomes.nina-moore.com/privacy | privacy policy, linked in footers |
+| https://shewhobecomes.nina-moore.com/privacy | old copy of the privacy policy; the site now has its own at /privacy/ |
 | https://shewhobecomes.nina-moore.com/she-who-becomes | old sales page, no longer linked from the site |
 | https://shewhobecomes.nina-moore.com/work-with-me | old sessions page, not mobile-friendly, no longer linked |
 
