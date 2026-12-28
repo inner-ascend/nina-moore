@@ -1,9 +1,3 @@
-/* the preview viewer keeps its scroll between pages (and its frame shell may scroll instead of this page): start each page at the top */
-(function(){if(location.hash)return;try{history.scrollRestoration='manual'}catch(e){}
-var moved=false;['wheel','touchstart','keydown'].forEach(function(e){addEventListener(e,function(){moved=true},{once:true,passive:true})});
-function top(){if(moved)return;scrollTo(0,0);try{document.documentElement.scrollIntoView({block:'start'})}catch(e){}
- try{if(parent!==window)parent.scrollTo(0,0)}catch(e){}}
-top();[50,250,700].forEach(function(t){setTimeout(top,t)});addEventListener('load',top);addEventListener('pageshow',top);})();
 /* nina moore · progressive enhancement only. the site reads fully without this file.
    .rise   fades in once on view
    .leaf   page turn: swings in from its spine once on view
