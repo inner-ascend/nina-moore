@@ -63,18 +63,9 @@ function idsIn(html) {
 // decision does not block every deploy. Delete the entry when it is fixed.
 const KNOWN_BROKEN = new Map();
 
-// URLs we cannot check from CI. Kajabi's checkout pages sit behind Cloudflare
-// bot protection that varies the response by client: 200 in a real browser,
-// 403 to curl from a laptop, and 404 to a datacenter IP like a GitHub runner.
-// That 404 is indistinguishable from a genuinely missing page, so fetching
-// them here would fail the build on links that work perfectly for buyers.
-// They are skipped and listed on every run — verify them in a real browser.
-const UNVERIFIABLE = [
-  {
-    pattern: /^https:\/\/shewhobecomes\.nina-moore\.com\/offers\/[^/]+\/checkout\/?$/,
-    why: 'Kajabi checkout behind Cloudflare bot protection — returns 404 to CI, 200 in a browser',
-  },
-];
+// URLs we cannot check from CI: skipped and listed on every run. None at the moment.
+// The site does not link to Kajabi (27 Dec 2026).
+const UNVERIFIABLE = [];
 
 // rel values that never fetch a document, so a 404 on the bare origin is meaningless
 const NON_FETCHING_REL = /\b(preconnect|dns-prefetch|preload|modulepreload)\b/i;

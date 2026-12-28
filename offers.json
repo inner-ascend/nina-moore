@@ -1,5 +1,5 @@
 {
-  "_readme": "One list of every offer. In any page, link to /go/<id> — the build swaps it for the real URL below, and also publishes nina-moore.com/go/<id> as a short link for Instagram, DMs and emails. Change a checkout here once and every button on the site follows. The buttons on /explore/ use first-conversation, four-weeks and membership, and the home page uses call: to change where one goes, change its \"url\" here. \"connected\": false takes the button off the page and sends the short link to the offer's section instead; delete that line (and check the \"url\") to connect it. The ones marked \"legacy\" are linked nowhere on the site: they stay only so short links already sent in DMs and emails keep working.",
+  "_readme": "One list of every offer. In any page, link to /go/<id> — the build swaps it for the real URL below, and also publishes nina-moore.com/go/<id> as a short link for Instagram, DMs and emails. Change a checkout here once and every button on the site follows. The buttons on /explore/ use first-conversation, four-weeks and membership, and the home page uses call: to change where one goes, change its \"url\" here. \"connected\": false takes the button off the page and sends the short link to the offer's section instead; delete that line (and check the \"url\") to connect it. The ones marked \"legacy\" are linked nowhere on the site: they stay only so short links already sent in DMs and emails keep working, and they open the offer that replaced the old one. Nothing here goes to Kajabi (27 Dec 2026).",
   "first-conversation": {
     "name": "Territories of Being — the first conversation",
     "price": "€150",
@@ -32,7 +32,7 @@
     "name": "Territories of Being — membership",
     "price": "€33 / month",
     "connected": false,
-    "url": "https://shewhobecomes.nina-moore.com/offers/JicjMvXT/checkout",
+    "url": "/explore/#membership",
     "page": "/explore/#membership",
     "share": {
       "title": "Territories of Being — membership",
@@ -41,34 +41,39 @@
     }
   },
   "she-who-becomes": {
-    "name": "She Who Becomes",
+    "name": "Territories of Being — membership (old She Who Becomes link)",
     "price": "€33 / month",
-    "url": "https://shewhobecomes.nina-moore.com/offers/JicjMvXT/checkout",
+    "url": "/explore/#membership",
     "page": null,
     "share": {
-      "title": "She Who Becomes — a community for women at a threshold",
-      "description": "You're not lost. You're in between. A community for women devoted to the lifelong art of becoming. €33 / month.",
-      "image": "/assets/og/she-who-becomes.jpg"
+      "title": "Territories of Being — membership",
+      "description": "A continuing conversation. Weekly gatherings in a group, €33 a month. Opens in February.",
+      "image": "/assets/og/home.jpg"
     },
     "legacy": true
   },
   "free-monday": {
-    "name": "She Who Becomes — 14 days free",
-    "price": "14 days free, then €33 / month",
-    "url": "https://shewhobecomes.nina-moore.com/offers/BfVJFP2a/checkout",
+    "name": "Territories of Being — membership (old free trial link)",
+    "price": "€33 / month",
+    "url": "/explore/#membership",
     "page": null,
     "share": {
-      "title": "She Who Becomes — 14 days free",
-      "description": "You're not lost. You're in between. A community for women devoted to the lifelong art of becoming. 14 days free, then €33 / month.",
-      "image": "/go-cards/free-monday.jpg"
+      "title": "Territories of Being — membership",
+      "description": "A continuing conversation. Weekly gatherings in a group, €33 a month. Opens in February.",
+      "image": "/assets/og/home.jpg"
     },
     "legacy": true
   },
   "sitting": {
-    "name": "A sitting — 90 minutes, one to one",
-    "price": "€85",
-    "url": "https://shewhobecomes.nina-moore.com/offers/kcUZF3p6/checkout",
+    "name": "Territories of Being — the first conversation (old sitting link)",
+    "price": "€150",
+    "url": "/explore/#twelve-weeks",
     "page": null,
+    "share": {
+      "title": "Territories of Being — a first conversation",
+      "description": "A ninety-minute conversation with Nina Moore, online in English, French or Spanish.",
+      "image": "/assets/og/home.jpg"
+    },
     "legacy": true
   },
   "journey": {
@@ -76,15 +81,22 @@
     "price": "€450",
     "url": "https://calendly.com/ninamoorerising/packages/28c02330-31c5-4191-a24b-0cd4dd617a02",
     "page": null,
-    "legacy": true
+    "legacy": true,
+    "share": {
+      "title": "Territories of Being — four weeks of conversation",
+      "description": "Four private 75-minute conversations with Nina Moore, online in English, French or Spanish.",
+      "image": "/assets/og/home.jpg"
+    }
   },
   "portal-poem": {
-    "name": "Portal Poem — 12-week private mentorship",
-    "price": "by application",
-    "url": "https://shewhobecomes.nina-moore.com/portal-poem",
+    "name": "Territories of Being — twelve weeks (old Portal Poem link)",
+    "price": "€620 / month",
+    "url": "/explore/#twelve-weeks",
     "page": null,
     "share": {
-      "image": "/assets/og/portal-poem.jpg"
+      "title": "Territories of Being — twelve weeks of private inquiry",
+      "description": "An in-depth exploration of a central theme in your life or a body of creative work.",
+      "image": "/assets/og/home.jpg"
     },
     "legacy": true
   }
