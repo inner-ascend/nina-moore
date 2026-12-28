@@ -13,6 +13,11 @@
 .page-cover__lede{margin-top:clamp(2.5rem,1.5rem + 4vw,5rem);max-width:var(--measure)}
 @media(min-width:900px){.page-cover__lede{margin-left:calc(50% - var(--sp-4))}}
 
+/* about: no title, the portrait first, then her sentence set large */
+.page-cover--about{padding-top:clamp(1.75rem,1rem + 2vw,3rem)}
+.page-cover--about .page-cover__fig{margin-top:clamp(1rem,.8rem + .8vw,1.5rem)}
+.page-cover__say{margin-top:clamp(2.25rem,1.5rem + 3vw,4.5rem);font:400 clamp(2.1rem,1.15rem + 3.4vw,4.75rem)/1.06 var(--display);letter-spacing:-.014em;text-wrap:balance;max-width:44ch}
+
 /* ---------- statement: one of her sentences that already stands alone, set very large ---------- */
 .statement{margin-block:clamp(3.5rem,2rem + 7vw,9rem);font:400 clamp(2.3rem,1.3rem + 4.2vw,5.75rem)/1.02 var(--display);letter-spacing:-.01em;text-wrap:balance;max-width:17ch}
 .statement--right{margin-left:auto;text-align:right}
