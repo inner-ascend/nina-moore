@@ -12,9 +12,9 @@
     }
   },
   "four-weeks": {
-    "name": "Territories of Being — four weeks, 4 × 75 minutes (paid directly on Stripe)",
+    "name": "Territories of Being — four weeks, 4 × 75 minutes (Calendly package: pay, then book each session)",
     "price": "€450",
-    "url": "https://buy.stripe.com/7sYeVd2X80jBgPGbgk43S0d",
+    "url": "https://calendly.com/ninamoorerising/packages/28c02330-31c5-4191-a24b-0cd4dd617a02",
     "page": "/explore/#four-weeks",
     "share": {
       "title": "Territories of Being — four weeks of conversation",
@@ -72,9 +72,9 @@
     "legacy": true
   },
   "journey": {
-    "name": "The Journey — four 60-minute sessions",
-    "price": "€420",
-    "url": "https://shewhobecomes.nina-moore.com/offers/TX52BXP2/checkout",
+    "name": "Territories of Being — four weeks, 4 × 75 minutes (old Journey link)",
+    "price": "€450",
+    "url": "https://calendly.com/ninamoorerising/packages/28c02330-31c5-4191-a24b-0cd4dd617a02",
     "page": null,
     "legacy": true
   },
